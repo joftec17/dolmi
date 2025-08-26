@@ -1,0 +1,29 @@
+.formulario{
+    padding-top: 20%;
+    padding-bottom: 5%;
+
+}
+
+.Formulario_enviado{
+    margin-top: 10%;
+    margin-bottom: 10%;
+    text-align: center;
+}
+
+.Enlace{
+
+    font-style: italic;
+
+}
+
+.Usuarios_registrados{
+    margin-top: 10%;
+    margin-bottom: 10%;
+    text-align: center;
+}
+
+
+form{
+    padding-left:  150px;
+    padding-right:  150px;
+}

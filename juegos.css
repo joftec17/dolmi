@@ -1,0 +1,34 @@
+.titulo{
+    text-align: center;
+    font-size: xx-large;
+    margin-top: 10%;
+}
+
+.parrafo{
+    text-align: center;
+    font-size: x-large;
+    margin-bottom: 10%;
+}
+.selector{
+    align-self: center;
+    margin-bottom: 10%;
+    margin-right: 15%;
+    margin-left: 15%;
+}
+
+@media (max-width: 768px) {
+    .titulo{
+        text-align: center;
+        font-size: xx-large;
+        margin-top: 40%;
+    }
+    .parrafo{
+        font-size: large;
+    }
+    .selector{
+    align-self: center;
+    margin-bottom: 30%;
+    margin-right: 15%;
+    margin-left: 15%;
+    }
+}

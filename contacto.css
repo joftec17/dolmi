@@ -1,0 +1,63 @@
+body {
+    background-color: white;
+}
+h1{
+    text-align: center;
+    font-size: 60px;
+}
+.texto_1 {
+    padding-top: 10%;
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    text-indent: 15px;
+    color: black;
+}
+.redes ul {
+    text-align: center;
+    text-shadow: black;
+    /*line-height: 40px;*/
+    font-size:x-large;
+    /*text-indent: 15px;*/
+    padding-bottom: 10%;
+    
+
+}
+.titulo_contactos{
+    text-align: center;   
+    font-size: 30px;
+    padding-left: 20px;
+}
+.Nombres{
+    text-decoration: none;
+    margin-left: 2%;
+    color: black;
+}
+
+@media (max-width: 768px) {
+    body{
+        padding-top: 40%;
+    }
+    .texto_1 {
+        padding-top: 10%;
+        text-align: center;
+        font-size: 90%;
+        color: black;
+    }
+
+    h1{
+        text-align: center;
+        font-size: 60%;
+    }
+    .titulo_contactos{
+        text-align: center;   
+        font-size: 30px;
+        margin-right: 2%;
+    }
+
+    .Nombres{
+        text-decoration: none;
+        color: black;
+        margin-right: 5%;
+    }
+}

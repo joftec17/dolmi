@@ -1,0 +1,30 @@
+.materias{
+    margin-top: 10%;
+    margin-bottom: 3%;
+}
+
+@media (max-width: 768px) {
+    .materias{
+        margin-top: 50%;
+        margin-bottom: 3%;
+    }
+}
+
+.titulo{
+    text-align: center;
+    font-size: xx-large;
+    margin-top: 10%;
+}
+
+.parrafo{
+    text-align: center;
+    font-size: x-large;
+    margin-bottom: 10%;
+}
+.selector{
+    align-self: center;
+    margin-bottom: 10%;
+    margin-right: 15%;
+    margin-left: 15%;
+}
+

@@ -1,0 +1,39 @@
+body{   
+    padding-top: 15%;     
+}
+
+.decoration{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+
+.imagen1{
+    width: 100%;
+    padding: 12px 100px;
+    text-align: left;
+
+}
+.pie{
+    padding-bottom: 12px;
+}
+
+
+.iniciar{
+    border-radius: 20px;
+
+}
+
+@media (max-width: 768px) {
+    body{
+        padding-top: 40%;
+
+    }
+
+}

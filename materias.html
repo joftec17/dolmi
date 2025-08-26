@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materias</title>
+    <link rel="stylesheet" href="/static/assets/css/materias.css">
+    <link rel="shortcut icon" href="/static/assets/img/Logo.ico"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous">
+
+</head>
+<body>
+    {% include 'navbar.html'%}
+
+
+<div class="materias">
+    <h1 style="text-align: center;">Hola, bienvenido a las <b>Materias.</b></h1>
+    <br>
+    <p style="text-align: center;">Aquí encontrarás nuestros cursos disponibles.</p>
+    <br>
+    <div class="selector">
+        <div class="row">
+            <div class="col-sm-6 mb-3 mb-sm-0" class="izq">
+                <div class="card">
+                    <img src="/static/assets/img/Sociales1.png" alt="" width="40%" style="align-self: center;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Ciencias Sociales</h5>
+                    <p class="card-text" style="text-align: center;">En este curso aprenderas sobre cultura de Colombia y otros paises.</p>
+                    <div class="position-absolute top-100 start-50 translate-middle">
+                        <a href="{{ url_for('Sociales') }}" class="btn btn-primary"  style="align-self: center;">Empezar</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+            
+
+            <div class="col-sm-6" class="der">
+                <div class="card" class="etiquetas">
+                    <img src="/static/assets/img/Matematicas.png" alt=""width="40%" style="align-self: center;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Matemáticas</h5>
+                    <p class="card-text" style="text-align: center;">En este curso aprenderas a como usar las matemáticas diariamente.</p>
+                    <div class="position-absolute top-100 start-50 translate-middle">
+                        <a href="{{ url_for('Matemáticas') }}" class="btn btn-primary"  style="align-self: center;">Empezar</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<br><br><br>
+<!--Pie de pagina-->
+{% include 'footer.html'%}
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js" integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu" crossorigin="anonymous"></script>
+</body>
+</html>
+</body>
+</html>

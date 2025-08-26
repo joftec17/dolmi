@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Quiz</title>
+  <link rel="stylesheet" href="/static/assets/css/quiz.css">
+  <link rel="shortcut icon" href="/static/assets/img/Logo.ico"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous">
+
+</head>
+<body>
+
+  
+{% include 'navbar.html'%}
+  <!-- Espaciado -->
+  <br><br><br><br><br><br><br><br><br><br>
+
+  <!-- Contenido del quiz -->
+  <main>
+    <h1 style="text-align: center;">Título del Quiz</h1>
+    <h2 style="text-align: center;"><strong>¿Cuál es la respuesta correcta?</strong></h2>
+
+    <form id="formulario">
+      <label class="respuesta" style="text-align: center;"><input type="radio" name="respuesta" value="1"> Respuesta 1</label>
+      <label class="respuesta" style="text-align: center;"><input type="radio" name="respuesta" value="2"> Respuesta 2</label>
+      <label class="respuesta" style="text-align: center;"><input type="radio" name="respuesta" value="3"> Respuesta 3</label>
+      <label class="respuesta" style="text-align: center;"><input type="radio" name="respuesta" value="4"> Respuesta 4</label>
+
+      <button type="button" class="btn" onclick="verificar()" style="align-self: center;" >Enviar</button>
+    </form>
+
+    <p id="resultado" style="font-size: 20px; font-weight: bold;"></p>
+  </main>
+  <br><br><br><br><br> <br>
+{% include 'footer.html'%}
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js" integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu" crossorigin="anonymous"></script>
+</body>
+</html>

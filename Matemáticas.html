@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sociales</title>
+    <link rel="stylesheet" href="/static/assets/css/Sociales.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous">
+    <link rel="shortcut icon" href="/static/assets/img/Logo.ico"/>
+</head>
+<body>
+{% include 'navbar.html'%}
+<!--Precentacion_Sociales-->
+    <img src="/static/assets/img/Matematicas.png" alt="" id="imagen">
+    <div id="Titulos">
+        <h1> Bienvenido al curso de Matemáticas basicas.</h1>
+        <p>En este curso aprenderas a como usar las matemáticas diariamente.</p>
+    </div>
+<!--Fin Precentacion_Sociales-->
+<!--Temario-->
+    <h1 class="Titulo_Temas">Temas</h1>
+    <div id="Temas">
+        <ul>
+            <li><b>Números Naturales</b></li>
+                <ol>1. Suma de numeros naturales</ol>
+                <ol>2. Resta de numeros naturales</ol>
+                <ol>3. Multiplicacion de numeros naturales</ol>
+                <ol>4. Divicion de numeros naturales</ol>
+                <ol>5. MCM y MCD</ol>
+            <br>
+            <li><b>Numeros racionales</b></li>
+                <ol>1. Concepto de fracción, tipos de fracciones.</ol>
+                <ol>2. Operaciones básicas con fracciones (suma, resta, multiplicación y división).</ol>
+                <ol>3. Fracciones equivalentes y simplificación.</ol>
+                <ol>4. Concepto de número decimal.</ol>
+                <ol>5. Operaciones básicas con decimales (suma, resta, multiplicación y división).</ol>
+                
+
+            <br>
+            <li><b>Razones y Proporciones</b></li>
+                <ol>1. Concepto de razón.</ol>
+                <ol>2. Concepto de proporción.</ol>
+                <ol>3. Regla de tres simple.</ol>
+                <ol>4. Porcentaje (introducción).</ol>
+
+            <br>
+            <li><b>Medición</b></li>
+                <ol>1. Unidades de longitud, área y volumen (introducción).</ol>
+                <ol>2. Perímetro de figuras planas.</ol>
+        </ul>
+    </div>
+    <br>
+
+    <div id="boton">
+        <button class="Boton" type="button">Empezar Curso!!</button>
+    </div>
+    <br>
+
+    <!--Fin Temario-->
+
+    <!--Pie de pagina-->
+{% include 'footer.html'%}
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js" integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu" crossorigin="anonymous"></script>
+</body>
+</html>

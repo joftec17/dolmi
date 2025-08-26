@@ -1,0 +1,31 @@
+#navbar_css{
+    margin-left: 5%;
+}
+
+
+#Imagen{
+    height:92px;
+    width: 400px;
+}
+
+.botones{
+    margin-left: 3%;
+}
+
+
+@media (max-width: 768px) {
+    #Imagen{
+        margin-left: 1%;
+        height:700%;
+        width: 700%;
+    }
+    #navbar_css{
+        height:10%;
+        width: 10%; 
+    }
+
+}
+
+.boton_salir{
+    align-items: flex-end;
+}

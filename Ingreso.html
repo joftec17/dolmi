@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <link rel="shortcut icon" href="assets/img/Logo.ico"/>
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link rel="stylesheet" href="assets/css/Inicio.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+    <!--NavBar DolMi-->
+    <nav class="navbar navbar-expand-lg bg-body-secondary fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="{{ url_for('Inicio') }}" id="Imagen"><img src="/static/assets/img/titutlo.png" alt="" height="92px" width="400px"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="{{ url_for('Inicio') }}">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Perfil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Quizzes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="{{ url_for('Ser_Juego') }}">Juegos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('contacto') }}">Contactenos</a>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <button class="btn btn-outline-success --bs-secondary-bg"><a href="Ingreso.html">Iniciar sesión</a></button>
+            <button class="btn btn-outline-success"><a href="registro.html">Registrarse</a></button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <br>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; height: 900px;">
+        <div style="background-color: #f0f0f0; display: flex; justify-content: center; align-items: center;">
+            <h1>Bienvenido a Dolmi</h1>
+        </div>
+        <div class="login-form-container" style="display: flex; justify-content: center; align-items: center;">
+            <form>
+                <h2 style="color: rgb(0, 0, 0); font-size: 45px;">Iniciar Sesión</h2>
+                <div class="form-group">
+                    <img src="assets/img/Logo.png" class="imagen_logo" alt="DolMi Logo">
+                    <label for="usuario">Usuario:</label>
+                    <input type="text" id="usuario" name="usuario" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="contrasena">Contraseña:</label>
+                    <input type="password" id="contrasena" name="contrasena" class="form-control">
+                </div>
+                <button type="submit" class="btn btn-primary">Entrar</button>
+                <p>O</p>
+                <button class="gmail-login-button">
+                    <img src="assets/img/gmail.jpg.avif" alt="Acceder con Gmail">
+                </button>
+            </form>
+        </div>
+    </div>
+    <br>
+    <br>
+    <footer>
+      <!--<div class="container-fluid bg-dark text-center p-3" id="Pie_PAGINA">-->
+        <p class="pie_pagina">Siguenos en nuestras redes sociales.</p>
+        <p class="pie_pagina">www.DolMi.edu.com</p>
+        <a href="https://www.facebook.com"><img src="assets/img/facebook-new.png" alt="" height="4%" width="4%"></a>
+        <a href="https://www.instagram.com"><img src="assets/img/CIS-A2K_Instagram_Icon_(Black).svg.png" alt="" height="4%" width="4%"></a>
+        <a href="https://www.youtube.com"><img src="assets/img/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png" alt="" width="4%" height="4%"></a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+</body>
+
+</html>

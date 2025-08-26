@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos</title>
+    <link rel="shortcut icon" href="/static/assets/img/Logo.ico"/>
+    <link rel="stylesheet" href="/static/assets/css/juegos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</head>
+<body>
+    {% include 'navbar.html'%}
+        
+        <h1 class="titulo">Juegos</h1>
+        <p class="parrafo">Hola, Aqui puedes divertirte y aprender<br> nuestros videojuegos </p>
+        
+    <div class="selector">
+        <div class="row">
+            <div class="col-sm-6 mb-3 mb-sm-0" class="izq">
+                <div class="card">
+                    <img src="static/Juego_test/Juego.apple-touch-icon.png" alt="" width="15%" style="align-self: center;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Test 2D</h5>
+                    <p class="card-text" style="text-align: center;">Este es un test de un juego 2D para el sitio web</p>
+                    <div class="position-absolute top-100 start-50 translate-middle">
+                        <a href="{{ url_for('Juego_2D') }}" class="btn btn-primary"  style="align-self: center;">Jugar</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6" class="der">
+                <div class="card">
+                    <img src="static/Juego_test/Juego.apple-touch-icon.png" alt=""width="15%" style="align-self: center;">
+                <div class="card-body">
+                    <h5 class="card-title" style="text-align: center;">Test 3D</h5>
+                    <p class="card-text" style="text-align: center;">Este es un test de un juego 2D para el sitio web</p>
+                    <div class="position-absolute top-100 start-50 translate-middle">
+                        <a href="{{ url_for('Juego_3D') }}" class="btn btn-primary"  style="align-self: center;">Jugar</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {% include 'footer.html'%}
+        
+</body>
+</html>

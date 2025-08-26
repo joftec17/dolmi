@@ -1,0 +1,78 @@
+body{
+    background-color:white;
+
+}
+
+
+.Texto_inicio{
+    text-align: center;
+    line-height: 40px;
+    text-indent: 15px;
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    #carouselExample{
+        margin-top: 15%;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+}
+
+#carouselExample{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+
+
+#Materias{
+    padding-left: 15px;
+}
+
+
+form{
+    padding-left:  150px;
+    padding-right:  150px;
+}
+
+#Subtitulo{
+    padding: 30px;
+    text-align: center;
+    font-size: 90px;
+}
+
+
+
+#Sociales{
+    text-decoration: none;
+    color: black;
+}
+
+#Matematicas{
+    text-decoration: none;
+    color: black;
+}
+
+.container{
+    padding-top: 50%;
+    padding-bottom: 20%;
+}
+
+button{
+    border-radius: 50px;
+    border: solid 2px white;
+    padding: 12px;
+    text-align: center;
+}
+.Boton{
+    text-align: center;
+}
+.Boton:active {
+    background: rgb(26, 55, 116);
+    color: white;
+}
+#boton{
+    text-align: center;
+}

@@ -1,0 +1,33 @@
+body{
+    padding-top: 10%;
+}
+.imagen{
+    width: 20%;
+    
+
+}
+.usuario{
+    padding-left: 15px;
+}
+.contraseña{
+    margin: 10px;
+
+}
+
+@media (max-width: 768px) {
+    body{
+        padding-top: 40%;
+
+    }
+    #Temas{
+        text-size-adjust: 70%;
+        margin-top: 15%;
+        margin-right:40%
+    }
+    #imagen{
+        float: left;
+        height: 30%;
+        width: 30%;
+        margin: 10% 10%;
+    }
+}

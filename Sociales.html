@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sociales</title>
+    <link rel="shortcut icon" href="/static/assets/img/Logo.ico"/>
+    <link rel="stylesheet" href="/static/assets/css/Sociales.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous">
+
+</head>
+<body>
+    {% include 'navbar.html'%}
+<!--Precentacion_Sociales-->
+    <img src="/static/assets/img/Sociales1.png" alt="" id="imagen">
+    <div id="Titulos">
+        <h1> Bienvenido al curso de ciencias sociales</h1>
+        <p>En este curso aprenderas sobre cultura de Colombia y otros paises.</p>
+    </div>
+<!--Fin Precentacion_Sociales-->
+<!--Temario-->
+    <h1 class="Titulo_Temas">Temas</h1>
+    <div id="Temas">
+        <ul>
+            <li><b>Prehistoria</b></li>
+                <ol>1. Descubrimientos</ol>
+                <ol>2. Creacion de sociedades</ol>
+                <ol>3. Evolucion humana</ol>
+                <ol>4. Periodos anteriores</ol>
+            <br>
+            <li><b>Periodos Historicos</b></li>
+                <ol>1. Edad Media</ol>
+                <ol>2. Civilizaciones Europeas</ol>
+                <ol>3. Civilizaciones Americanas</ol>
+                <ol>4. Conquista de America</ol>
+                <ol>5. Revolucion Francesa</ol>
+
+            <br>
+            <li><b>Procesos de independecia</b></li>
+                <ol>1. Independencia de Colombia</ol>
+                <ol>2. Historias de libertadores Latinomericanos</ol>
+                <ol>3. Independencia de EE.UU</ol>
+                <ol>4. Procesos de independencia en Latinoamerica</ol>
+
+            <br>
+            <li><b>Conflictos belicos</b></li>
+                <ol>1. Primera guerra mundial</ol>
+                <ol>2. Segunda guerra mundial</ol>
+                <ol>3. Guerra fria</ol>
+        </ul>
+    </div>
+    <br>
+
+    <div id="boton">
+        <button class="Boton" type="button">Empezar Curso!!</button>
+    </div>
+    <br>
+
+    <!--Fin Temario-->
+
+    <!--Pie de pagina-->
+   {% include 'footer.html'%}
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js" integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu" crossorigin="anonymous"></script>
+</body>
+</html>
